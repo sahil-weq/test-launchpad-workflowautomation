@@ -1,0 +1,1143 @@
+CAMPAIGN,AD GROUP,KEYWORD,MATCH TYPE
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,lease,Phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,specials,Phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,specials,Phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,dealership,Phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,dealers,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Specials,dealers,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Battery,brakes,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Battery,filter,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Battery,fluid,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Battery,inspection,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Battery,maintenance,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Battery,mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Battery,oil,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Battery,tires,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Battery,transmission,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,Battery,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,filter,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,inspection,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,maintenance,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,oil,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,transmission,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,for sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,buy,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Inspection,battery,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Inspection,brakes,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Inspection,filter,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Inspection,fluid,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Inspection,maintenance,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Inspection,mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Inspection,oil,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Inspection,tires,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Inspection,transmission,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Inspection,for sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Inspection,buy,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Maintenance,battery,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Maintenance,brakes,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Maintenance,filter,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Maintenance,fluid,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Maintenance,inspection,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Maintenance,mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Maintenance,oil,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Maintenance,tires,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Maintenance,transmission,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Maintenance,for sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Maintenance,buy,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,battery,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,brakes,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,filter,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,fluid,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,inspection,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,oil,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,tires,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,transmission,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,for sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,buy,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,battery,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,brakes,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,inspection,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,tires,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,transmission,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,for sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,buy,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Recall,battery,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Recall,brakes,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Recall,filter,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Recall,fluid,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Recall,inspection,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Recall,mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Recall,transmission,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Recall,for sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Recall,buy,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,battery,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,brakes,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,filter,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,fluid,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,inspection,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,transmission,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,for sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,buy,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,battery,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,brakes,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,filter,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,fluid,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,inspection,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,tires,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,transmission,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,for sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,buy,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Tires,battery,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Tires,brakes,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Tires,filter,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Tires,fluid,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Tires,inspection,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Tires,mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Tires,transmission,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Transmission,brakes,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Transmission,filter,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Transmission,inspection,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Transmission,maintenance,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Transmission,mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Transmission,oil,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Transmission,tires,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Transmission,for sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Transmission,buy,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,brakes,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,filter,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,fluid,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,inspection,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,maintenance,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,oil,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,oil,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,repair,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,service,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,transmission,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,for sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,buy,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_OEM,OEM,cost,Phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_OEM,OEM,discount,Phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_OEM,OEM,finance,Phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_OEM,OEM,incentive,Phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_OEM,OEM,lease,Phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_OEM,OEM,{{make}} dealer,Phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_OEM,OEM,near me,Phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_OEM,OEM,preowned,Phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_OEM,OEM,used,Phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,TM,cost,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,TM,discount,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,TM,finance,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,TM,incentive,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,TM,lease,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,incentive,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,specials,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,{{Dealership_name}},Exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,finance,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,lease,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,cbd,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,cbd oil,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,social oil,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,junkyard,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,salvage yard,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,customer service,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,apr,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,,{{Dealership_name}},Exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,,finance,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,,lease,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,,cbd,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,,cbd oil,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,,social oil,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,,junkyard,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,,salvage yard,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,,customer service,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,,apr,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,new,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,classic,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,2026,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,2025,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,vintage,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1940,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1941,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1942,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1943,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1944,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1945,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1946,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1947,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1948,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1949,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1950,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1951,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1952,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1953,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1954,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1955,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1956,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1957,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1958,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1959,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1960,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1961,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1962,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1963,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1964,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1965,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1966,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1967,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1968,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1969,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1970,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1971,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1972,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1973,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1974,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1975,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1976,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1977,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1978,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1979,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1980,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1981,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1982,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1983,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1984,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1985,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1986,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1987,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1988,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1989,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1990,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1991,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1992,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1993,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1994,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1995,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1996,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1997,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1998,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,1999,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,40s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,50s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,60s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,70s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,80s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,90s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,accident,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,account,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,after market,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,amazon,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,auction,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,auto nation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,autonation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,bad,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,bicycle,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,bike,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,by owner,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,cable,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,cannabis,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,car.com,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,career,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,cbd,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,cbd oil,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,cheap,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,cheapest,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,comcast,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,craigslist,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,decoder,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,ebike,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,edmunds,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,edmunds.com,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,founded,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,founder,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,free,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,how to say,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,internet,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,jobs,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,launch,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,lawsuit,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,log in,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,log ins,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,login,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,logins,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,moped,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,most expensive,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,motorcycle,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,overpriced,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,owner,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,pics,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,pictures,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,poster,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,pronounce,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,race,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,racing,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,rating,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,registration,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,release,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,rent,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,rental,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,repossessed,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,review,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,salary,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,scooter,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,spell,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,staff,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,stats,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,sued,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,television,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,travel,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,trip,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,trip advisor,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,tripadvisor,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,tv,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,upgrade,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,vacation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,wiki,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,wikipedia,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,youtube,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,"""on star""",broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,,"""private seller""",broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1940,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1941,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1942,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1943,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1944,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1945,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1946,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1947,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1948,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1949,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1950,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1951,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1952,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1953,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1954,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1955,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1956,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1957,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1958,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1959,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1960,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1961,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1962,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1963,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1964,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1965,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1966,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1967,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1968,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1969,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1970,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1971,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1972,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1973,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1974,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1975,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1976,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1977,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1978,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1979,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1980,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1981,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1982,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1983,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1984,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1985,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1986,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1987,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1988,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1989,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1990,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1991,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1992,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1993,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1994,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1995,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1996,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1997,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1998,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,1999,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,40s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,50s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,60s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,70s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,80s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,90s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,accident,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,account,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,after market,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,amazon,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,auction,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,auto nation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,autonation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,bad,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,bicycle,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,bike,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,by owner,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,cable,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,cannabis,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,car.com,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,career,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,cbd,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,cbd oil,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,cheap,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,cheapest,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,comcast,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,craigslist,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,decoder,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,ebike,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,edmunds,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,edmunds.com,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,founded,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,founder,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,free,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,how to say,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,internet,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,jobs,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,launch,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,lawsuit,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,log in,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,log ins,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,login,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,logins,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,moped,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,most expensive,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,motorcycle,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,overpriced,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,owner,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,pics,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,pictures,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,poster,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,pronounce,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,race,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,racing,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,rating,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,registration,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,release,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,rent,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,rental,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,repossessed,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,review,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,salary,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,scooter,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,spell,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,staff,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,stats,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,sued,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,television,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,travel,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,trip,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,trip advisor,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,tripadvisor,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,tv,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,upgrade,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,vacation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,wiki,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,wikipedia,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,youtube,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,"""on star""",broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,,"""private seller""",broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1940,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1941,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1942,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1943,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1944,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1945,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1946,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1947,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1948,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1949,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1950,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1951,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1952,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1953,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1954,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1955,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1956,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1957,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1958,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1959,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1960,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1961,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1962,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1963,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1964,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1965,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1966,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1967,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1968,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1969,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1970,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1971,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1972,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1973,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1974,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1975,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1976,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1977,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1978,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1979,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1980,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1981,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1982,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1983,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1984,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1985,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1986,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1987,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1988,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1989,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1990,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1991,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1992,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1993,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1994,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1995,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1996,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1997,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1998,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,1999,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,40s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,50s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,60s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,70s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,80s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,90s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,accident,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,account,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,after market,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,amazon,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,auction,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,auto nation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,autonation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,bad,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,bicycle,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,bike,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,by owner,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,cable,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,cannabis,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,car.com,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,career,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,cbd,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,cbd oil,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,cheap,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,cheapest,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,comcast,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,craigslist,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,decoder,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,ebike,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,edmunds,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,edmunds.com,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,founded,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,founder,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,free,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,how to say,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,internet,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,jobs,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,launch,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,lawsuit,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,log in,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,log ins,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,login,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,logins,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,moped,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,most expensive,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,motorcycle,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,overpriced,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,owner,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,pics,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,pictures,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,poster,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,pronounce,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,race,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,racing,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,rating,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,registration,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,release,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,rent,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,rental,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,repossessed,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,review,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,salary,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,scooter,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,spell,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,staff,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,stats,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,sued,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,television,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,travel,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,trip,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,trip advisor,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,tripadvisor,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,tv,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,upgrade,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,vacation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,wiki,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,wikipedia,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,youtube,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,"""on star""",broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},,"""private seller""",broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1940,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1941,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1942,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1943,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1944,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1945,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1946,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1947,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1948,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1949,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1950,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1951,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1952,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1953,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1954,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1955,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1956,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1957,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1958,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1959,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1960,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1961,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1962,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1963,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1964,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1965,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1966,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1967,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1968,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1969,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1970,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1971,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1972,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1973,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1974,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1975,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1976,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1977,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1978,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1979,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1980,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1981,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1982,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1983,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1984,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1985,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1986,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1987,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1988,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1989,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1990,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1991,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1992,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1993,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1994,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1995,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1996,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1997,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1998,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,1999,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,40s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,50s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,60s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,70s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,80s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,90s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,accident,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,account,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,after market,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,amazon,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,auction,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,auto nation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,autonation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,bad,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,bicycle,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,bike,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,by owner,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,cable,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,cannabis,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,car.com,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,career,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,cbd,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,cbd oil,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,cheap,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,cheapest,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,comcast,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,craigslist,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,decoder,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,ebike,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,edmunds,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,edmunds.com,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,founded,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,founder,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,free,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,how to say,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,internet,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,jobs,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,launch,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,lawsuit,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,log in,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,log ins,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,login,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,logins,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,moped,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,most expensive,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,motorcycle,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,overpriced,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,owner,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,pics,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,pictures,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,poster,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,pronounce,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,race,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,racing,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,rating,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,registration,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,release,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,rent,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,rental,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,repossessed,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,review,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,salary,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,scooter,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,spell,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,staff,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,stats,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,sued,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,television,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,travel,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,trip,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,trip advisor,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,tripadvisor,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,tv,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,upgrade,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,vacation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,wiki,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,wikipedia,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,youtube,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,"""on star""",broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,"""private seller""",broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1940,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1941,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1942,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1943,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1944,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1945,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1946,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1947,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1948,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1949,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1950,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1951,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1952,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1953,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1954,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1955,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1956,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1957,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1958,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1959,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1960,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1961,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1962,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1963,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1964,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1965,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1966,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1967,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1968,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1969,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1970,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1971,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1972,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1973,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1974,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1975,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1976,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1977,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1978,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1979,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1980,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1981,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1982,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1983,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1984,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1985,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1986,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1987,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1988,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1989,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1990,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1991,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1992,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1993,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1994,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1995,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1996,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1997,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1998,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,1999,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,40s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,50s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,60s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,70s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,80s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,90s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,accident,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,account,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,after market,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,amazon,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,auction,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,auto nation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,autonation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,bad,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,bicycle,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,bike,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,by owner,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,cable,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,cannabis,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,car.com,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,career,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,cbd,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,cbd oil,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,cheap,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,cheapest,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,comcast,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,craigslist,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,decoder,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,ebike,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,edmunds,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,edmunds.com,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,founded,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,founder,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,free,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,how to say,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,internet,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,jobs,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,launch,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,lawsuit,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,log in,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,log ins,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,login,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,logins,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,moped,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,most expensive,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,motorcycle,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,overpriced,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,owner,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,pics,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,pictures,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,poster,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,pronounce,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,race,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,racing,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,rating,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,registration,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,release,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,rent,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,rental,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,repossessed,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,review,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,salary,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,scooter,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,spell,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,staff,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,stats,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,sued,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,television,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,travel,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,trip,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,trip advisor,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,tripadvisor,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,tv,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,upgrade,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,vacation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,wiki,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,wikipedia,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,youtube,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,"""on star""",broad
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,"""private seller""",broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1940,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1941,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1942,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1943,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1944,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1945,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1946,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1947,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1948,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1949,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1950,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1951,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1952,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1953,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1954,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1955,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1956,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1957,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1958,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1959,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1960,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1961,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1962,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1963,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1964,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1965,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1966,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1967,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1968,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1969,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1970,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1971,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1972,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1973,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1974,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1975,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1976,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1977,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1978,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1979,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1980,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1981,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1982,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1983,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1984,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1985,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1986,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1987,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1988,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1989,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1990,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1991,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1992,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1993,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1994,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1995,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1996,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1997,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1998,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,1999,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,40s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,50s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,60s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,70s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,80s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,90s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,accident,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,account,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,after market,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,amazon,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,auction,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,auto nation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,autonation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,bad,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,bicycle,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,bike,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,by owner,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,cable,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,cannabis,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,car.com,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,career,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,cbd,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,cbd oil,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,cheap,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,cheapest,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,comcast,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,craigslist,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,decoder,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,ebike,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,edmunds,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,edmunds.com,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,founded,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,founder,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,free,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,how to say,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,internet,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,jobs,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,launch,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,lawsuit,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,log in,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,log ins,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,login,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,logins,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,moped,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,most expensive,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,motorcycle,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,overpriced,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,owner,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,pics,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,pictures,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,poster,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,pronounce,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,race,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,racing,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,rating,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,registration,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,release,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,rent,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,rental,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,repossessed,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,review,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,salary,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,scooter,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,spell,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,staff,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,stats,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,sued,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,television,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,travel,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,trip,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,trip advisor,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,tripadvisor,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,tv,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,upgrade,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,vacation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,wiki,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,wikipedia,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,youtube,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,"""on star""",broad
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,,"""private seller""",broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1940,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1941,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1942,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1943,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1944,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1945,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1946,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1947,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1948,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1949,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1950,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1951,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1952,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1953,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1954,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1955,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1956,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1957,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1958,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1959,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1960,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1961,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1962,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1963,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1964,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1965,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1966,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1967,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1968,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1969,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1970,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1971,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1972,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1973,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1974,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1975,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1976,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1977,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1978,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1979,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1980,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1981,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1982,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1983,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1984,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1985,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1986,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1987,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1988,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1989,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1990,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1991,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1992,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1993,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1994,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1995,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1996,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1997,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1998,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,1999,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,40s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,50s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,60s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,70s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,80s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,90s,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,accident,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,account,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,after market,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,amazon,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,auction,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,auto nation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,autonation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,bad,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,bicycle,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,bike,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,by owner,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,cable,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,cannabis,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,car.com,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,career,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,cbd,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,cbd oil,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,cheap,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,cheapest,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,comcast,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,craigslist,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,decoder,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,ebike,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,edmunds,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,edmunds.com,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,founded,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,founder,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,free,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,how to say,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,internet,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,jobs,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,launch,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,lawsuit,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,log in,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,log ins,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,login,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,logins,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,moped,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,most expensive,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,motorcycle,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,overpriced,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,owner,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,pics,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,pictures,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,poster,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,pronounce,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,race,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,racing,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,rating,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,registration,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,release,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,rent,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,rental,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,repossessed,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,review,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,salary,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,scooter,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,spell,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,staff,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,stats,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,sued,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,television,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,travel,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,trip,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,trip advisor,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,tripadvisor,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,tv,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,upgrade,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,vacation,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,wiki,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,wikipedia,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,youtube,broad
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,on star,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,,private seller,phrase

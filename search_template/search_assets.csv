@@ -1,0 +1,16 @@
+CAMPAIGN,AD GROUP,ASSET TYPE,CALLOUT TEXT,SITELINK TITLE,SITELINK DESCRIPTION 1,SITELINK DESCRIPTION 2,SITELINK URL,SNIPPET HEADER,SNIPPET VALUES,PHONE NUMBER,PROMOTION OCCASION,PROMOTION TYPE,PROMOTION CURRENCY,PROMOTION DISCOUNT VALUE,PROMOTION ITEM,PROMOTION FINAL URL,PROMOTION DETAILS,PROMOTION VALUE,PROMOTION START DATE,PROMOTION END DATE,PRICE EXTENSION TYPE,PRICE QUALIFIER,PRICE CURRENCY,PRICE ITEM HEADER,PRICE ITEM DESCRIPTION,PRICE ITEM PRICE,PRICE ITEM UNIT,PRICE ITEM FINAL URL
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,,Callout,Competitively Priced,,,,,,,,,,,,,,,,,,,,,,,,,
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,,Callout,Local {{make}} Repairs,,,,,,,,,,,,,,,,,,,,,,,,,
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,,Callout,Certified {{make}} Technicians,,,,,,,,,,,,,,,,,,,,,,,,,
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,,Callout,Online Scheduling,,,,,,,,,,,,,,,,,,,,,,,,,
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,,Sitelink,,Service Specials,See this month's offers,and schedule servicing today.,https://www.dealersite.com/service/specials,,,,,,,,,,,,,,,,,,,,,
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,,Sitelink,,Service Appointments,Schedule a service for your vehicle,online today at {{dealership_name}}.,https://www.dealersite.com/service/appointments,,,,,,,,,,,,,,,,,,,,,
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,,Sitelink,,Service Department,View services & offers available,at {{dealership_name}}.,https://www.dealersite.com/service,,,,,,,,,,,,,,,,,,,,,
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,Sitelink,,{{make}} Tire Shop,Schedule a tire service,or shop for new tires.,https://www.dealersite.com/tires,,,,,,,,,,,,,,,,,,,,,
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,Structured Snippet,,,,,,Service catalog,"Oil Change, Brake Repair, Brake Fluid Change, Wiper Replacement",,,,,,,,,,,,,,,,,,,
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},,Call,,,,,,,,-554.0,,,,,,,,,,,,,,,,,,
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,Sitelink,,Service Appointments,Schedule a service for your vehicle,online today at {{dealership_name}}.,https://www.dealersite.com/service/appointments,,,,,,,,,,,,,,,,,,,,,
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,Sitelink,,Service Appointments,Schedule a service for your vehicle,online today at {{dealership_name}}.,https://www.dealersite.com/service/appointments,,,,,,,,,,,,,,,,,,,,,
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,Promotion,,,,,,,,,Black Friday,Monetary Discount,$,100.0,Brake Replacement,https://www.brakes.com,On Order Above,1000,2026-04-01,2026-04-30,,,,,,,,
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,Promotion,,,,,,,,,,Percent Discount,$,0.2,Brake Replacement,https://www.brakes.com,Promo Code,BRAKES20OFF,,,,,,,,,,
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},,Price,,,,,,,,,,,,,,,,,,,Services,From,$,Oil Change,Full synthetic oil change,49.99,per hour,https://dealership.com/specialprice

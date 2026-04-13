@@ -1,0 +1,42 @@
+CAMPAIGN,AD GROUP
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Specials
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,TM
+{{campaign_prefix}}_{{dealership_name}}_Search_OEM,OEM
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Features
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Specials
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Battery
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Inspection
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Maintenance
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Recall
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Tires
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Transmission
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Battery
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Maintenance
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Mechanic
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Recall
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Service
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} Features
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} Specials
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} Features
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} Specials
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model}}_Spanish,Spanish {{model1}}

@@ -1,0 +1,18 @@
+{
+  "name": "launchpad-phase2-tests",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:valid": "playwright test tests/valid-upload.spec.ts",
+    "test:errors": "playwright test tests/error-scenarios/",
+    "codegen": "playwright codegen https://dev-launchpad-ui-485798526007.us-central1.run.app",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^25.5.2",
+    "dotenv": "^16.4.5",
+    "typescript": "^6.0.2"
+  }
+}

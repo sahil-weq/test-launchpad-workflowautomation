@@ -1,0 +1,801 @@
+CAMPAIGN,AD GROUP,KEYWORD,MATCH TYPE
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} {{city_1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} {{city_1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} {{city_2}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} {{city_2}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} {{city_3}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} {{city_3}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} {{city_4}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} {{city_4}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} {{zip_code}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} {{zip_code}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} {{street_name}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} {{street_name}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} dealer {{street_name}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} dealer {{street_name}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} dealer {{zip_code}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} dealer {{zip_code}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} dealer,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} dealer,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} dealer near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} dealer near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} dealership,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} dealership,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} dealership near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} dealership near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} showroom,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,{{make}} showroom,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Dealership,test drive a {{make}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} for sale,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} for sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} for sale near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} for sale near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,finance a {{make}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,finance a {{make}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,lease a {{make}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,lease a {{make}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} apr,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} apr,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} cost,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} cost,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} finance,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} finance,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} finance deals,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} finance deals,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} finance rates,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} finance rates,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} financing,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} financing,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} interest rates,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} interest rates,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} lease,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} lease,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} lease deals,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} lease deals,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} payment,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} payment,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} price,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Lease,{{make}} price,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Specials,{{make}} deal,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Specials,{{make}} deal,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Specials,{{make}} discount,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Specials,{{make}} discount,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Specials,{{make}} incentive,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Specials,{{make}} incentive,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Specials,{{make}} offer,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Specials,{{make}} offer,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Specials,{{make}} special,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Specials,{{make}} special,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Specials,{{make}} sale,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Specials,{{make}} sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Specials,{{make}} sales events,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer,Specials,{{make}} sales events,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} electric cars,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} electric cars,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} electric suvs,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} electric suvs,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} electric trucks,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} electric trucks,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} electric vehicles,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} electric vehicles,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} ev cars,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} ev cars,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} ev suvs,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} ev suvs,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} ev trucks,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} ev trucks,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} ev vehicles,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} ev vehicles,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} hybrid cars,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} hybrid cars,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} hybrid suvs,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} hybrid suvs,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} hybrid trucks,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} hybrid trucks,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} hybrid vehicles,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Electric,Electric,{{make}} hybrid vehicles,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_OEM,OEM,{{make}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_OEM,OEM,{{make}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,TM,{{dealership_name}} {{make}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,TM,{{dealership_name}} {{make}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,TM,{{dealership_name}} {{make}} {{city_1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,TM,{{dealership_name}} {{make}} {{city_1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,TM,{{dealership_name}} {{make}} {{city_2}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,TM,{{dealership_name}} {{make}} {{city_2}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,TM,{{dealership_name}} {{make}} {{city_3}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,TM,{{dealership_name}} {{make}} {{city_3}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,TM,{{dealership_name}} {{make}} {{city_4}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Trademark,TM,{{dealership_name}} {{make}} {{city_4}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,test drive a used {{make}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,certified preowned {{make}} dealer,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,certified preowned {{make}} dealer,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,certified preowned {{make}} dealer near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,certified preowned {{make}} dealer near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,certified preowned {{make}} dealership,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,certified preowned {{make}} dealership,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,certified preowned {{make}} dealership near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,certified preowned {{make}} dealership near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,certified preowned {{make}} for sale,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,certified preowned {{make}} for sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,certified preowned {{make}} for sale near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,certified preowned {{make}} for sale near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,certified preowned {{make}} near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,certified preowned {{make}} near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} {{zip_code}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} {{zip_code}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} {{street_name}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} {{street_name}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} dealer {{street_name}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} dealer {{street_name}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} dealer {{zip_code}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} dealer {{zip_code}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,preowned {{make}} cost,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,preowned {{make}} dealer,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,preowned {{make}} dealer,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,preowned {{make}} dealership,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,preowned {{make}} dealership,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,preowned {{make}} dealership near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,preowned {{make}} dealership near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,preowned {{make}} for sale,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,preowned {{make}} for sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,preowned {{make}} for sale near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,preowned {{make}} for sale near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,preowned {{make}} near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,preowned {{make}} near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,preowned {{make}} payment,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,preowned {{make}} payment,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,preowned {{make}} price,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,preowned {{make}} price,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} cost,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} cost,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} dealer,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} dealer,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} dealer near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} dealer near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} dealership,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} dealership,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} dealership near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} dealership near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} for sale,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} for sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} for sale near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} for sale near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} payment,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} payment,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} price,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Dealership,used {{make}} price,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,certified preowned {{make}} deal,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,certified preowned {{make}} deal,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,certified preowned {{make}} discount,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,certified preowned {{make}} discount,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,certified preowned {{make}} incentive,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,certified preowned {{make}} incentive,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,certified preowned {{make}} offer,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,certified preowned {{make}} offer,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,certified preowned {{make}} sale,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,certified preowned {{make}} sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,certified preowned {{make}} special,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,certified preowned {{make}} special,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,preowned {{make}} deal,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,preowned {{make}} deal,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,preowned {{make}} discount,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,preowned {{make}} discount,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,preowned {{make}} incentive,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,preowned {{make}} incentive,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,preowned {{make}} offer,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,preowned {{make}} offer,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,preowned {{make}} sale,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,preowned {{make}} sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,preowned {{make}} special,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,preowned {{make}} special,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,used {{make}} deal,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,used {{make}} deal,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,used {{make}} discount,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,used {{make}} discount,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,used {{make}} incentive,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,used {{make}} incentive,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,used {{make}} offer,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,used {{make}} offer,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,used {{make}} sale,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,used {{make}} sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,used {{make}} special,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used_Dealer,Specials,used {{make}} special,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Features,{{model_1}} {{feature 1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Features,{{model_1}} {{feature 1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Features,{{model_1}} {{feature 2}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Features,{{model_1}} {{feature 2}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Features,{{model_1}} {{feature 3}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Features,{{model_1}} {{feature 3}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Features,{{model_1}} {{feature 4}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Features,{{model_1}} {{feature 4}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Features,{{model_1}} {{feature 5}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Features,{{model_1}} {{feature 5}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Features,{{model_1}} features,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Features,{{model_1}} features,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Features,{{model_1}} walkaround,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,finance a {{make}} {{model_1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,finance a {{make}} {{model_1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,how much is a {{make}} {{model_1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,how much is a {{make}} {{model_1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,lease a {{make}} {{model_1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,lease a {{make}} {{model_1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} apr,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} apr,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} finance,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} finance,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} finance,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} finance,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} finance rates,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} finance rates,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} for sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} for sale,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} for sale near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} for sale near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} interest rates,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} interest rates,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} lease,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} lease,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} leasing,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} leasing,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} msrp,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} msrp,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} payment,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} payment,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} price,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{make}} {{model_1}} price,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,new {{make}} {{model_1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,new {{make}} {{model_1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,test drive a {{model_1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,test drive a {{model_1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{model_1}} cost,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} For Sale,{{model_1}} cost,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Specials,{{make}} {{model_1}} deal,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Specials,{{make}} {{model_1}} deal,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Specials,{{make}} {{model_1}} discount,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Specials,{{make}} {{model_1}} discount,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Specials,{{make}} {{model_1}} incentive,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Specials,{{make}} {{model_1}} incentive,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Specials,{{make}} {{model_1}} special,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model1}},{{model1}} Specials,{{make}} {{model_1}} special,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} Features,{{model_2}} {{feature 1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} Features,{{model_2}} {{feature 1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} Features,{{model_2}} {{feature 2}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{model_2}} {{feature 2}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{model_2}} {{feature 3}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{model_2}} {{feature 3}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{model_2}} {{feature 4}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{model_2}} {{feature 4}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{model_2}} {{feature 5}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{model_2}} {{feature 5}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{model_2}} features,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{model_2}} features,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{model_2}} walkaround,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,finance a {{make}} {{model_2}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,finance a {{make}} {{model_2}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,how much is a {{make}} {{model_2}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,how much is a {{make}} {{model_2}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,lease a {{make}} {{model_2}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,lease a {{make}} {{model_2}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} apr,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} apr,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} finance,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} finance,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} finance,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} finance,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} finance rates,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} finance rates,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} for sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} for sale,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} for sale near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} for sale near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} interest rates,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} interest rates,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} lease,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} lease,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} leasing,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} leasing,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} msrp,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} msrp,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} For Sale,{{make}} {{model_2}} near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} Specials,{{make}} {{model_2}} payment,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} Specials,{{make}} {{model_2}} payment,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} Specials,{{make}} {{model_2}} price,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} Specials,{{make}} {{model_2}} price,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} Specials,new {{make}} {{model_2}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} Specials,new {{make}} {{model_2}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} Specials,test drive a {{model_2}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model2}},{{model2}} Specials,test drive a {{model_2}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} Features,{{model_2}} cost,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} Features,{{model_2}} cost,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} Features,{{make}} {{model_2}} deal,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_2}} deal,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_2}} discount,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_2}} discount,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_2}} incentive,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_2}} incentive,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_2}} special,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_2}} special,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{model_3}} {{feature 1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{model_3}} {{feature 1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{model_3}} {{feature 2}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{model_3}} {{feature 2}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{model_3}} {{feature 3}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{model_3}} {{feature 3}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{model_3}} {{feature 4}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{model_3}} {{feature 4}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{model_3}} {{feature 5}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{model_3}} {{feature 5}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{model_3}} features,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{model_3}} features,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{model_3}} walkaround,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,finance a {{make}} {{model_3}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,finance a {{make}} {{model_3}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,how much is a {{make}} {{model_3}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,how much is a {{make}} {{model_3}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,lease a {{make}} {{model_3}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,lease a {{make}} {{model_3}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_3}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_3}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_3}} apr,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_3}} apr,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_3}} finance,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_3}} finance,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_3}} finance,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_3}} finance,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_3}} finance rates,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_3}} finance rates,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_3}} for sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_3}} for sale,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_3}} for sale near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} For Sale,{{make}} {{model_3}} for sale near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} Specials,{{make}} {{model_3}} interest rates,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} Specials,{{make}} {{model_3}} interest rates,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} Specials,{{make}} {{model_3}} lease,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} Specials,{{make}} {{model_3}} lease,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} Specials,{{make}} {{model_3}} leasing,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} Specials,{{make}} {{model_3}} leasing,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} Specials,{{make}} {{model_3}} msrp,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_{{Model3}},{{model3}} Specials,{{make}} {{model_3}} msrp,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} {{model_3}} near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} {{model_3}} near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} {{model_3}} payment,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} {{model_3}} payment,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} {{model_3}} price,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} {{model_3}} price,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,new {{make}} {{model_3}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,new {{make}} {{model_3}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,test drive a {{model_3}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,test drive a {{model_3}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{model_3}} cost,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{model_3}} cost,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} {{model_3}} deal,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} {{model_3}} deal,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} {{model_3}} discount,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} {{model_3}} discount,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} {{model_3}} incentive,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} {{model_3}} incentive,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} {{model_3}} special,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} {{model_3}} special,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,concesionario {{make}} de {{city_1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,concesionario {{make}} de {{city_1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,concesionario {{make}} de replace or write delete,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,concesionario {{make}} de replace or write delete,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} city,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} city,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} {{city_1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} {{city_1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} la vergne,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} la vergne,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} replace or write delete,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} replace or write delete,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} {{state}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} {{state}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} a la venta,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} a la venta,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} a la venta cerca de mí,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} a la venta cerca de mí,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} cerca de mí,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Dealership Spanish,{{make}} cerca de mí,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,arrendamiento de {{make}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,arrendamiento de {{make}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,arrendar un {{make}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,arrendar un {{make}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,financiamiento de {{make}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,financiamiento de {{make}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,financiar un {{make}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,financiar un {{make}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,finanzas de {{make}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,finanzas de {{make}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,ofertas de arrendamiento de {{make}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,ofertas de arrendamiento de {{make}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,ofertas financieras de {{make}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,ofertas financieras de {{make}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,costo de {{make}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,costo de {{make}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,pago de {{make}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,pago de {{make}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,precio de {{make}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Dealer_Spanish,Lease Spanish,precio de {{make}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} certificado de segunda mano {{city_1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} certificado de segunda mano {{city_1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} certificado de segunda mano en {{city_1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} certificado de segunda mano en {{city_1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} {{city_1}} de seminuevo,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} {{city_1}} de seminuevo,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} de {{city_1}} de segunda mano certicado,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} de {{city_1}} de segunda mano certicado,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} de segunda mano certificado,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} de segunda mano certificado,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} de segunda mano certificado cerca de mi,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} de segunda mano certificado cerca de mi,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} de segunda mano certificado cerca de mi,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} de segunda mano certificado cerca de mi,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} de segunda mano en {{city_1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} de segunda mano en {{city_1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} de segunda mano en {{city_1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} de segunda mano en {{city_1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} de usado certificado,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} de usado certificado,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} seminuevo,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} seminuevo,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} usado,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} usado,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} usado,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} usado,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} usado {{city_1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} usado {{city_1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} usado en {{city_1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,concesionario {{make}} usado en {{city_1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,{{make}} seminuevo {{city_1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,{{make}} de segunda mano cerca de mi,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,{{make}} de segunda mano cerca de mi,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,{{make}} usado cerca de mi,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,{{make}} usado cerca de mi,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,{{make}} usado certificado a la venta cerca de mi,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,{{make}} usado certificado a la venta cerca de mi,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,Make usado certificado cerca de mi,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,Make usado certificado cerca de mi,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,Make usado en venta cerca de mi,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,Make usado en venta cerca de mi,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,Make usados,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,Make usados,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,Make usados en venta cerca de mi,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,Make usados en venta cerca de mi,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,se vende Make seminuevo,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,se vende Make seminuevo,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,se vende Make seminuevo certificado,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_Used Dealer_Spanish,Used Dealership Spanish,se vende Make seminuevo certificado,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Battery,{{make}} battery,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Battery,{{make}} battery,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Battery,{{make}} battery replacement,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Battery,{{make}} battery replacement,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} brake fluid change,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} brake fluid change,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} brake fluid flush,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} brake fluid flush,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} brake pad replacement,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} brake pad replacement,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} brake pads,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} brake pads,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} brake replacement,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} brake replacement,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} brake special,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} brake special,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} brakes,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} brakes,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} brakes near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} brakes near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} rear brake pad replacement,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} rear brake pad replacement,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} rear brakes,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Brakes,{{make}} rear brakes,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil and filter change,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil and filter change,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil and filter change coupon,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil and filter change coupon,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Inspection,{{make}} inspection,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Inspection,{{make}} inspection,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Inspection,{{make}} inspection cost,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Inspection,{{make}} inspection cost,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Inspection,{{make}} vehicle inspection,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Inspection,{{make}} vehicle inspection,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Maintenance,{{make}} maintenance,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Maintenance,{{make}} maintenance,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Maintenance,{{make}} maintenance near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Maintenance,{{make}} maintenance near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,best {{make}} mechanic near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,best {{make}} mechanic near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,best {{make}} mechanic near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,best {{make}} mechanic near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,certified {{make}} mechanic near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,certified {{make}} mechanic near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,certified {{make}} mechanic near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,certified {{make}} mechanic near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} auto mechanic,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} auto mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} car mechanic,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} car mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} car mechanic near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} car mechanic near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} certified mechanic,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} certified mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} dealer mechanic,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} dealer mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} dealership mechanic,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} dealership mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} mechanic,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} mechanic near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} mechanic near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} mechanic shop,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} mechanic shop,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} mechanics,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,{{make}} mechanics,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,mechanic {{make}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Mechanic,mechanic {{make}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} change oil coupon,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} change oil coupon,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} dealer oil change near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} dealer oil change near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} dealer oil change special,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} dealer oil change special,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} dealership oil change,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} dealership oil change,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} dealership oil change coupon,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} dealership oil change coupon,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} discount oil change,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} discount oil change,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} full synthetic oil change,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} full synthetic oil change,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} near me oil change,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} near me oil change,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change and tire rotation,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change and tire rotation,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change and tire rotation coupons,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change and tire rotation coupons,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change appointment,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change appointment,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change cost,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change cost,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change coupon,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change coupon,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change coupons near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change coupons near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change package,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change package,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change specials,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} oil change specials,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} service oil change,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} service oil change,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} service oil change coupons,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} service oil change coupons,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} synthetic oil change,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} synthetic oil change,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} synthetic oil change coupon,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,{{make}} synthetic oil change coupon,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,oil change coupons at {{make}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Oil Change,oil change coupons at {{make}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,buy {{make}} parts,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,buy {{make}} parts,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,discount {{make}} parts,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,discount {{make}} parts,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,factory {{make}} parts,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,factory {{make}} parts,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,genuine {{make}} parts,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,genuine {{make}} parts,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} auto parts,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} auto parts,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} auto parts near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} auto parts near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} car accessories,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} car accessories,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} car parts,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} car parts,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} dealer parts,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} dealer parts,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} oem parts,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} oem parts,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} oem parts online,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} oem parts online,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} original parts,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} original parts,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} parts,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} parts,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} parts and accessories,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} parts and accessories,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} parts and service,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} parts and service,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} parts for sale,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} parts for sale,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} parts near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} parts near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} parts store,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,{{make}} parts store,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,new {{make}} parts,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Parts,new {{make}} parts,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Recall,{{make}} recall,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Recall,{{make}} recall service,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,{{make}} car repair shop,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,{{make}} car repair shop,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,{{make}} car repair shop near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,{{make}} car repair shop near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,{{make}} dealership auto repair near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,{{make}} dealership auto repair near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,{{make}} repair,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,{{make}} dealership repair,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,{{make}} dealership repair,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,{{make}} repair,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,{{make}} repair near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,{{make}} repair near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,{{make}} service and repair,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Repair,{{make}} service and repair,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,best {{make}} service center near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,best {{make}} service center near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} appointments,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} appointments,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} auto center,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} auto center,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} auto service,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} auto service,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} auto service center,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} auto service center,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} auto service near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} auto service near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} car service appointment,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} car service appointment,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} car service center,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} car service center,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} car service center near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} car service center near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} certified service,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} certified service,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} certified service center near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} certified service center near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} dealer maintenance,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} dealer maintenance,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} dealer service center,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} dealer service center,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} dealer service near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} dealer service near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} dealership maintenance,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} dealership maintenance,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} dealership near me service center,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} dealership near me service center,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} dealership service center,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} dealership service center,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} dealership service center near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} dealership service center near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} dealership service near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} dealership service near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} maintenance appointment,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} maintenance appointment,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} maintenance near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} maintenance near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} maintenance service cost,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} maintenance service cost,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service center near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service center near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service center nearby,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service center nearby,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service discounts,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service discounts,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service now,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service now,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service offers,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service offers,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service shop,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service shop,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service specials near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service specials near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} special offers,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} special offers,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} vehicle service,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} vehicle service,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,nearby {{make}} service center,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,nearby {{make}} service center,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,service {{make}} now,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,service {{make}} now,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{city_1}} {{make}} service,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{city_1}} {{make}} service,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service {{city_1}},phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,{{make}} service {{city_1}},exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Service,service {{make}} now,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Tires,{{make}} tire replacement,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Tires,{{make}} tire replacement,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Tires,{{make}} tire rotation,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Tires,{{make}} tire rotation,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Tires,{{make}} tire rotation coupon,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Tires,{{make}} tire rotation coupon,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Tires,{{make}} tires,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Tires,{{make}} tires,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Tires,{{make}} tires near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Tires,{{make}} tires near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Transmission,{{make}} dealer transmission fluid change,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Transmission,{{make}} dealer transmission fluid change,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Transmission,{{make}} transmission fluid change,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Transmission,{{make}} transmission fluid change,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Transmission,{{make}} transmission flush,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Transmission,{{make}} transmission flush,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Maintenance,{{make}} tune up,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps,Maintenance,{{make}} tune up,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Battery,electric {{electric model}} battery maintenance,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Battery,electric {{electric model}} battery maintenance,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Battery,electric {{electric model}} battery replacement,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Battery,electric {{electric model}} battery replacement,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Battery,{{make}} electric {{electric model}} battery replacement,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Battery,{{make}} electric {{electric model}} battery replacement,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Battery,{{make}} {{electric model}} battery,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Battery,{{make}} {{electric model}} battery,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Maintenance,{{make}} electric maintenance,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Maintenance,{{make}} electric maintenance,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Maintenance,{{make}} electric maintenance near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Maintenance,{{make}} electric maintenance near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Mechanic,{{make}} electric {{electric model}} mechanic,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Mechanic,{{make}} electric {{electric model}} mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Mechanic,{{make}} electric mechanic,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Mechanic,{{make}} electric mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Recall,{{model_1}} recall service,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Recall,{{make}} {{model_1}} recall,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Recall,{{make}} {{model_1}} recall service,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Service,{{make}} electric {{electric model}} service,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Service,{{make}} electric {{electric model}} service,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Service,{{make}} electric {{electric model}} service center,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Service,{{make}} electric {{electric model}} service center,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Service,{{make}} electric {{electric model}} service center near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Service,{{make}} electric {{electric model}} service center near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Service,{{make}} electric {{electric model}} service near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Service,{{make}} electric {{electric model}} service near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires,{{model_1}} tire replacement,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires,{{model_1}} tire rotation,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires,{{model_1}} tire rotation,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires,{{model_1}} tire rotation coupon,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires,{{model_1}} tire rotation coupon,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires,{{model_1}} tires,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires,{{model_1}} tires,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires,{{model_1}} tires near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires,{{model_1}} tires near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires,{{make}} electric tire rotation,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires,{{make}} electric tire rotation,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires,{{make}} electric tire coupon,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires,{{make}} electric tire replacement,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires,{{make}} electric tires,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires,{{make}} electric tires,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires,{{make}} electric tires near me,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires,{{make}} electric tires near me,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires,{{make}} tire replacement,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Electric,Electric Tires,{{make}} tire rotation coupon,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,{{dealership_}} brakes,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,{{dealership_}} brakes,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,{{dealership_}} maintenance,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,{{dealership_}} maintenance,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,{{dealership_}} mechanic,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,{{dealership_}} mechanic,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,{{dealership_}} oil change,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,{{dealership_}} oil change,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,{{dealership_}} repairs,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,{{dealership_}} repairs,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,{{dealership_}} service,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,{{dealership_}} service,phrase
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,{{dealership_}} service center,exact
+{{campaign_prefix}}_{{dealership_name}}_Search_FixedOps_Trademark,Fixed Ops Trademark,{{dealership_}} service center,phrase

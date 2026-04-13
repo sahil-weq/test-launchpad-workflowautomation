@@ -1,0 +1,68 @@
+============================================================
+SHEET: 1. campaign ad_group
+============================================================
+Instructions: 
+ 1. Enter ONE row per campaign ad group.
+ 2. keywords/ads are on separate sheets.
+ 3. Campaign Name must be UNIQUE and must EXACTLY match what you use in Ad Groups, Keywords, Ads, Assets, and Negative Keywords sheets.
+ 4. Characters allowed in CAMPAIGN & AD GROUP column are space("" "") or hypen (""-"") or underscore(""_"") and all Alphanumerical characters"
+
+
+============================================================
+SHEET: 2. keywords
+============================================================
+Instructions:
+1. One row per SEARCH keyword. Repeat Campaign + Ad Group name for every keyword in that group.
+ 2. One row = one keyword. An ad group with 30 keywords = 30 rows here.
+ 3. Campaign Name + Ad Group Name together identify which ad group this keyword belongs to.
+ 4. Both must EXACTLY match a row in Sheet 1. campaign ad_group.
+ 5. Match Type: Exact | Phrase | Broad — system validates this. Any other value = error. This is case insensitive, so PHRASE or phrase still gets read.
+ 6. Use {{tokens}} in keywords. e.g. '{{make}} {{model}} dealer {{city_1}}'
+ 7.This sheet is for POSITIVE keywords only.
+
+============================================================
+SHEET: 3. negative_keywords
+============================================================
+Instructions:
+1. One row per keyword. Repeat Campaign name for every keyword.
+2. Match Type: Exact | Phrase | Broad — system validates this. Any other value = error. This is case insensitive, so PHRASE or phrase still gets read.
+ 3. Use {{tokens}} in keywords. e.g. '{{make}} {{model}} dealer {{city_1}}'
+ 4.This sheet is for NEGATIVE campaign level keywords only.
+ 5. Keep the AD GROUP column blank for applying the negative to CAMPAIGN level negatives.
+
+============================================================
+SHEET: 4. ads
+============================================================
+Instructions:
+1. Each row = one Ads. Ad Group with 5 ads = 5 rows here.
+ 2. CAMPAIGN & AD GROUP  must EXACTLY match a Sheet 1.
+ 3. Leave unused headline/description columns blank — do NOT put placeholder text.
+ 4. HEADLINE 1 - 3 are mandatory, HEADLINE 4-15 are optional (all should be <=30 Char)
+ 5. DESCRIPTION  ≤90 chars, Two DESCRIPTION are Mandatory, upto 4 Descriptions can be added.
+ 6. PATH 1 and PATH 2 are optional
+ 7. FINAL URL: mandatory
+ 8. TRACKING TEMPLATE: optional
+
+============================================================
+SHEET: 5. assets
+============================================================
+Instructions:
+ 1. One row = one asset (one callout, one sitelink, one snippet value, etc.)
+ 2. ASSET TYPE options: Sitelink | Callout | Structured Snippet | Call | Promotion | Price. This is case insensitive, so PHRASE or phrase still gets read.
+ 3. Assets are applied at the campaign level unless Ad Group Name is also filled.
+ 4. SITELINKs: fill Sitelink Text + Desc 1 + Desc 2 + Final URL columns.
+5. CALLOUTs: fill Asset Text only (max 25 chars per callout).
+6. SNIPPETs: fill Header and Values columns (comma-separated values).
+7. CALL: fill Phone Number column only.
+ 8. PRICE:
+------Price Header: The name of the product or service (e.g., "Full Synthetic Oil Change").
+------Price Amount: Include the value and currency (e.g., "79.99 USD").
+------Price Description: Brief details of the offer (max 25 chars).
+------Price Qualifier: Optional (e.g., "From", "Up to").
+------Price Unit: Optional (e.g., "per hour", "per month").
+9. PROMOTION:
+------Occasion: Choose from Google's list (e.g., "Labor Day", "Back to school") or leave blank for a generic "Special Offer".
+------Promotion Target: The specific item or service being promoted (e.g., "New Tires").
+------Discount Type: Specify if it is a "Monetary discount" (e.g., 50 USD) or "Percent discount" (e.g., 20%).
+------Promotion Code: Optional (e.g., "SAVE20").
+------Final URL: Must lead to a page that clearly mentions the promotion

@@ -1,0 +1,4 @@
+CAMPAIGN,AD GROUP,KEYWORD,MATCH TYPE
+Test_Search_Dealer,Dealership,test make dealer,exact
+Test_Search_Dealer,Dealership,test make dealer near me,Modified
+Test_Search_Dealer,Lease,test make lease,BMM
